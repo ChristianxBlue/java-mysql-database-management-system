@@ -22,3 +22,25 @@ The project includes Java source files, database configuration files, and applic
 
 ## Project Type
 Individual academic project developed as part of the Bachelor of Science in Information Technology program at the University of Central Florida.
+
+## Application Screenshots
+
+### Root Interface
+![Root Command 1](RootCommand1.png)
+![Root Command 10A](RootCommand10A.png)
+![Root Command 10B](RootCommand10B.png)
+
+### Client 1 Interface
+![Client 1 Command 1](Client1Command1.png)
+![Client 1 Command 2A](Client1Command2A.png)
+
+### Client 2 Interface
+![Client 2 Command 1](Client2Command1.png)
+![Client 2 Command 2A](Client2Command2A.png)
+
+### Accountant Interface
+![Accountant Query 1](AccountantQuery1.png)
+![Accountant Query 2](AccountantQuery2.png)
+
+### Database Operations
+![Workbench Operations Count](WorkbenchOperationsCount.png)
